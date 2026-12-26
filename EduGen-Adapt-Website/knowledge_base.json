@@ -1,0 +1,10 @@
+[
+    "Python is a high-level programming language known for its simple syntax.",
+    "A for loop in Python is used to iterate over a sequence such as a list, tuple, or string.",
+    "A while loop repeatedly executes a block of code as long as its condition is true.",
+    "The range() function generates a sequence of numbers commonly used with for loops.",
+    "The break statement terminates a loop immediately.",
+    "The continue statement skips the current iteration and moves to the next iteration.",
+    "Nested loops are loops placed inside another loop.",
+    "An infinite loop continues executing indefinitely unless interrupted."
+]

@@ -1,0 +1,14 @@
+{
+    "project_name": "EduGen-Adapt",
+    "dataset": "Open University Learning Analytics Dataset (OULAD)",
+    "prediction_model": "Random Forest",
+    "generative_model": "Qwen2.5-1.5B-Instruct",
+    "embedding_model": "all-MiniLM-L6-v2",
+    "rag_method": "FAISS",
+    "early_engagement_window_days": 30,
+    "learner_categories": [
+        "Support Needed",
+        "On Track",
+        "Advanced"
+    ]
+}
